@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/JarvisLib/basictypes.txt" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/JarvisLib/util.txt" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/JarvisBoot.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/AbstractAtom.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/CommandAtom.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/DictionnaryAtom.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/ObjectAtom.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/OperatorNewPrimitive.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/PrimitiveOperationAtom.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/integers/IntegerPrimitiveAdd.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/integers/IntegerPrimitiveEquals.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/integers/IntegerPrimitiveMultiply.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/integers/IntegerPrimitiveOperation.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/atoms/primitives/integers/IntegerPrimitiveSubtract.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/interpreter/JarvisEnvironment.java" charset="ISO-8859-1" />
+    <file url="file://$PROJECT_DIR$/src/jarvis/interpreter/JarvisInterpreter.java" charset="ISO-8859-1" />
+  </component>
+</project>
