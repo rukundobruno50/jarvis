@@ -3,72 +3,78 @@
 
 !mute
 
-#Attention! Vous devez modifier ce test pour établir le lien d'héritage entre les classes.
-#L'écriture peut varier selon votre implémentation.
+#Attention! Vous devez modifier ce test pour Ã©tablir le lien d'hÃ©ritage entre les classes.
+#L'Ã©criture peut varier selon votre implÃ©mentation.
 
 
-#Définition de la classe Félin
+#DÃ©finition de la classe FÃ©lin
 !{.
 
 	!{.
 		"silence..."
 	}
 	!ref sonFonction
-	
+
 	!{.
 		"Miamscrunchscrunch"
 	}
 	!ref mangerFonction
-	
-	
+
+
 	("description")
-	
+
 	["son" sonFonction "manger" mangerFonction]
-	
+
+	[]
+
 	Object
-	
+
 	!(Class new)
 }
 !a
 !ref Felin
 
-#Définition de la classe Chat
+#Dï¿½finition de la classe Chat
 !{.
 
 	!{.
 		"Meow"
 	}
-	!ref sonFonction	
-	
-	
+	!ref sonFonction
+
+
 	!{.
 		!(self age)
 		!(int new)
 		!(!a * 4)
-		!(!a value)		
+		!(!a value)
 	}
 	!ref fonctionAgeHumain
-	
+
 	("age")
-	
+
 	["son" sonFonction "ageHumain" fonctionAgeHumain]
-	
+
+	[]
+
 	Felin
-	
+
 	!(Class new)
 }
 !a
 !ref Chat
 
-#Définition de la classe Chat Domestique
-!{.	
-	
+#Dï¿½finition de la classe Chat Domestique
+!{.
+
 	("nom")
-	
+
 	[]
-	
+
+	[]
+
 	Chat
-	
+
 	!(Class new)
 }
 !a
@@ -114,5 +120,5 @@
 !c
 
 
-	
+
 !unmute

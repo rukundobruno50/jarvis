@@ -20,6 +20,7 @@ import jarvis.atoms.ObjectAtom;
 import jarvis.atoms.StringAtom;
 import jarvis.atoms.primitives.OperatorNewPrimitive;
 
+import jarvis.atoms.primitives.OperatorSetFunction;
 import jarvis.atoms.primitives.integers.IntegerPrimitiveAdd;
 import jarvis.atoms.primitives.integers.IntegerPrimitiveEquals;
 import jarvis.atoms.primitives.integers.IntegerPrimitiveMultiply;
@@ -31,6 +32,7 @@ import jarvis.atoms.primitives.booleans.BoolPrimitiveOr;
 import jarvis.atoms.primitives.booleans.BoolPrimitiveAnd;
 import jarvis.exceptions.UndefinedSymbolException;
 import jarvis.ui.MainWindow;
+import jarvis.atoms.NullAtom;
 
 public class JarvisInterpreter {
 
@@ -140,6 +142,7 @@ public class JarvisInterpreter {
 		environment.put("_integerMultiplyPrimitive", new IntegerPrimitiveMultiply());
 		environment.put("_integerEqualsPrimitive", new IntegerPrimitiveEquals());
 		environment.put("_operatorNewPrimitive", new OperatorNewPrimitive());
+		environment.put("_operatorSetFunction", new OperatorSetFunction());
 
 		environment.put("_integerLessThanPrimitive", new IntegerPrimitiveLessThan());
 		environment.put("_integerGreaterThanPrimitive", new IntegerPrimitiveGreaterThan());
@@ -188,6 +191,8 @@ public class JarvisInterpreter {
 		ListAtom members = new ListAtom();
 		members.add(new StringAtom("attributes"));
 		members.add(new StringAtom("methods"));
+		members.add(new StringAtom("classVariables"));
+		members.add(new StringAtom("superClass"));
 
 		HashMap<String, AbstractAtom> m = new HashMap<String, AbstractAtom>();
 		DictionnaryAtom methods = new DictionnaryAtom(m);
@@ -209,6 +214,8 @@ public class JarvisInterpreter {
 
 		data.add(members);
 		data.add(methods);
+		data.add(new DictionnaryAtom());
+		data.add(new NullAtom());
 
 		ObjectAtom ClassClass = new ObjectAtom(null, data, this);
 

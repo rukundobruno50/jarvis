@@ -1,37 +1,50 @@
 
 !mute
 
-#HÉRITAGE: il manque la classe Object.
-# Vous devriez la définir ici.
+#HÃ‰RITAGE: il manque la classe Object.
+# Vous devriez la dÃ©finir ici.
 
 
 
-#MUTATEUR: c'est une fonctionnalité 
+#MUTATEUR: c'est une fonctionnalitï¿½ 
 #de base de tous les objets...
 
 
 
 
+#Classe racine de tous les objets Jarvis.
+()
+["set" _operatorSetFunction]
+[]
+null
+!(Class new)
+!ref Object
 
 
-#Classe servant à faire des conditions
+#Classe servant ï¿½ faire des conditions
 ("true" "false")
 []
 
+[]
+Object
 !(Class new)
 !ref ifelse
 
 #OPERATIONSPRIMITIVES
-#définition incomplète del a classe int.
+#dÃ©finition incomplÃ©te del a classe int.
 ("value")
 ["+" _integerAddPrimitive "-" _integerSubtractPrimitive "*" _integerMultiplyPrimitive "==" _integerEqualsPrimitive "<" _integerLessThanPrimitive ">" _integerGreaterThanPrimitive]
+[]
+Object
 !(Class new)
 !ref int
 
 #OPERATIONSPRIMITIVES
-#définition incomplète de la classe bool.
+#dÃ©finition incomplÃ©te de la classe bool.
 ("value")
 ["!" _boolNotPrimitive "&&" _boolAndPrimitive "||" _boolOrPrimitive]
+[]
+Object
 !(Class new)
 !ref bool
 

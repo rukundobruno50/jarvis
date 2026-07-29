@@ -1,0 +1,104 @@
+!load JarvisLib/basictypes.txt
+!load JarvisLib/util.txt
+
+!mute
+
+
+#Classe Animal
+#Attribut d'instance : nom
+#Variables de classe : espece, population
+!{.
+
+	("nom")
+
+	[]
+
+	["espece" "animal" "population" 0]
+
+	Object
+
+	!(Class new)
+}
+!a
+!ref Animal
+
+
+#Classe Chat
+#Chat hérite de Animal.
+#Il hérite donc de l'attribut nom et des variables de classe espece/population.
+#Il ajoute une variable de classe cri.
+!{.
+
+	()
+
+	[]
+
+	["cri" "meow"]
+
+	Animal
+
+	!(Class new)
+}
+!a
+!ref Chat
+
+
+#Création de deux chats.
+!(Chat new "Mistigri")
+!ref chat1
+
+!(Chat new "Caramel")
+!ref chat2
+
+
+#Attributs d'instance différents.
+!(chat1 nom)
+!p
+!c
+
+!(chat2 nom)
+!p
+!c
+
+
+#Variable de classe héritée de Animal.
+!(chat1 espece)
+!p
+!c
+
+
+#Variable de classe propre à Chat.
+!(chat1 cri)
+!p
+!c
+
+
+#Population initiale, héritée de Animal.
+!(chat1 population)
+!p
+!c
+
+
+#Modification d'une variable de classe héritée.
+!(chat1 set "population" 2)
+!p
+!c
+
+#chat2 voit la même valeur, car population est partagée.
+!(chat2 population)
+!p
+!c
+
+
+#Modification d'une variable de classe de Chat.
+!(chat2 set "cri" "miaou")
+!p
+!c
+
+#chat1 voit aussi la nouvelle valeur.
+!(chat1 cri)
+!p
+!c
+
+
+!unmute

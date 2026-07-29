@@ -82,6 +82,12 @@
 	#définition des méthodes
 	["hauteur" fonctionHauteur "largeur" fonctionLargeur "perimetre" fonctionPerimetre]
 
+	#variables de classe
+	[]
+
+	#super-classe
+	Object
+
 	#Définition de la classe
 	!(Class new)
 }
